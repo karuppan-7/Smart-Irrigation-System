@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>AI Smart Irrigation</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌱 AI Smart Irrigation System</h1>
+
+<form action="/predict" method="POST">
+
+<label for="soil">Soil Moisture (%)</label>
+
+<input
+id="soil"
+type="number"
+step="0.1"
+name="soil"
+placeholder="Enter soil moisture"
+required>
+
+<label for="temperature">Temperature (°C)</label>
+
+<input
+id="temperature"
+type="number"
+step="0.1"
+name="temperature"
+placeholder="Enter temperature"
+required>
+
+<label for="humidity">Humidity (%)</label>
+
+<input
+id="humidity"
+type="number"
+step="0.1"
+name="humidity"
+placeholder="Enter humidity"
+required>
+
+<label for="rainfall">Rainfall (mm)</label>
+
+<input
+id="rainfall"
+type="number"
+step="0.1"
+name="rainfall"
+placeholder="Enter rainfall"
+required>
+
+<label for="crop">Crop</label>
+
+<select id="crop" name="crop">
+
+<option>Rice</option>
+
+<option>Wheat</option>
+
+<option>Maize</option>
+
+<option>Cotton</option>
+
+<option>Sugarcane</option>
+
+</select>
+
+<label for="soil_type">Soil Type</label>
+
+<select id="soil_type" name="soil_type">
+
+<option>Clay</option>
+
+<option>Loamy</option>
+
+<option>Sandy</option>
+
+<option>Black</option>
+
+</select>
+
+<button type="submit">
+
+Predict Irrigation
+
+</button>
+
+</form>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

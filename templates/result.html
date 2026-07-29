@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Prediction Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌱 Irrigation Prediction Result</h1>
+
+    <div class="result-card">
+
+        <h2>{{ prediction }}</h2>
+
+    </div>
+
+    <table>
+
+        <tr>
+            <th>Parameter</th>
+            <th>Value</th>
+        </tr>
+
+        <tr>
+            <td>Soil Moisture</td>
+            <td>{{ soil }} %</td>
+        </tr>
+
+        <tr>
+            <td>Temperature</td>
+            <td>{{ temperature }} °C</td>
+        </tr>
+
+        <tr>
+            <td>Humidity</td>
+            <td>{{ humidity }} %</td>
+        </tr>
+
+        <tr>
+            <td>Rainfall</td>
+            <td>{{ rainfall }} mm</td>
+        </tr>
+
+        <tr>
+            <td>Crop</td>
+            <td>{{ crop }}</td>
+        </tr>
+
+        <tr>
+            <td>Soil Type</td>
+            <td>{{ soil_type }}</td>
+        </tr>
+
+    </table>
+
+    <a href="/">
+
+        <button>
+
+            Predict Again
+
+        </button>
+
+    </a>
+
+</div>
+
+</body>
+
+</html>

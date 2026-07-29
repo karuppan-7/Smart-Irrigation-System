@@ -1,0 +1,16 @@
+SoilMoisture,Temperature,Humidity,Rainfall,Crop,SoilType,Irrigation
+20,35,60,2,Rice,Clay,1
+25,33,65,5,Rice,Clay,1
+35,30,75,15,Rice,Clay,0
+18,38,55,0,Wheat,Sandy,1
+45,27,85,20,Wheat,Sandy,0
+30,29,70,10,Maize,Loamy,0
+15,36,45,1,Maize,Loamy,1
+40,28,80,18,Cotton,Black,0
+22,34,58,3,Cotton,Black,1
+28,31,68,8,Sugarcane,Clay,1
+42,26,88,25,Sugarcane,Clay,0
+17,37,50,1,Rice,Loamy,1
+38,29,78,12,Rice,Loamy,0
+24,32,60,4,Wheat,Clay,1
+41,27,82,22,Wheat,Clay,0
